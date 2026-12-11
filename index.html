@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TaskFlow - Kanban Board</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    
+<header>
+    <h1>TaskFlow</h1>
+    <p>Manage your tasks easily</p>
+
+    <div class="add-task">
+
+        <input
+            type="text"
+            placeholder="Enter task title"
+        >
+
+        <select>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+
+        <button>Add Task</button>
+
+    </div>
+</header>
+
+    
+
+  
+<main>
+    <section class="board">
+
+       
+
+<div class="board-column">
+    <h2>To Do <span>2</span></h2>
+
+    <div class="task-card">
+        <h3>Learn HTML Basics</h3>
+        <p class="priority high">High Priority</p>
+        <p>Due: Dec 12, 2026</p>
+    </div>
+
+    <div class="task-card">
+        <h3>Learn CSS Basics</h3>
+        <p class="priority medium">Medium Priority</p>
+        <p>Due: Dec 13, 2026</p>
+    </div>
+</div>
+
+        </div>
+
+        
+
+<div class="board-column">
+    <h2>In Progress <span>2</span></h2>
+
+    <div class="task-card">
+        <h3>Create Website Layout</h3>
+        <p class="priority high">High Priority</p>
+        <p>Due: Dec 14, 2026</p>
+    </div>
+
+    <div class="task-card">
+        <h3>Practice Flexbox</h3>
+        <p class="priority low">Low Priority</p>
+        <p>Due: Dec 15, 2026</p>
+    </div>
+</div>
+
+        </div>
+
+
+<div class="board-column">
+    <h2>Done <span>1</span></h2>
+
+    <div class="task-card">
+        <h3>Create Project Folder</h3>
+        <p class="priority low">Low Priority</p>
+        <p>Due: Dec 10, 2026</p>
+    </div>
+</div>
+
+        </div>
+
+    </section>
+</main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

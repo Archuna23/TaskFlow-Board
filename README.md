@@ -25,3 +25,25 @@ TaskFlow is a simple Kanban board designed to organize and manage daily tasks.
 
 ## Developer
 Archuna Devi R
+## Week 2 – JavaScript Functionality
+
+This week, I enhanced the TaskFlow Kanban Board using JavaScript.
+
+### Features Implemented
+
+- Add new tasks using the task form.
+- Select task priority (Low, Medium, High).
+- Prevent empty task titles.
+- Move tasks between To Do, In Progress, and Done columns.
+- Delete tasks with confirmation.
+- Automatically update task counts.
+
+### Technologies Used
+
+- HTML
+- CSS
+- JavaScript
+
+### Project Status
+
+Week 2 JavaScript functionality completed successfully.
